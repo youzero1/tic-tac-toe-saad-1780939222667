@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme {
+  --color-red-primary: #c0392b;
+  --color-red-dark: #922b21;
+  --color-red-light: #e74c3c;
+  --color-red-pale: #fadbd8;
+  --color-red-faint: #fef9f9;
+  --color-board-bg: #1a0a09;
+  --color-cell-bg: #2c1210;
+  --color-cell-hover: #3d1a17;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #1a0a09;
+  min-height: 100vh;
+}
